@@ -1,0 +1,10 @@
+{
+  "checked_on": "2026-11-27",
+  "python": "3.10.12",
+  "command": "OPENBLAS_NUM_THREADS=1 QT_QPA_PLATFORM=offscreen python -m pytest -q tests",
+  "passed": 29,
+  "duration_s": 5.19,
+  "eskf_sha256": "a76334214a0968c2d684273d9b8d20ab062512a2bb58fd26c146a625c78bb868",
+  "hardware_retested_during_packaging": false,
+  "note": "Estimator unchanged; packaging edits parameterize connections, include frozen regression source and prepare public documentation."
+}

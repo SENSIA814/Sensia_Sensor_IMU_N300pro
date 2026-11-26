@@ -1,0 +1,29 @@
+{
+  "method": "Anonymized summary; real logs are not included in the repository.",
+  "capture": {
+    "samples": 89966,
+    "duration_sensor_s": 179.93,
+    "sample_interval_ms": 2,
+    "crc_errors": 0,
+    "missing_samples": 0,
+    "clock_resets": 0,
+    "startup_discarded_bytes": 94,
+    "processing_mean_ms": 0.620166,
+    "processing_p99_ms": 1.07449
+  },
+  "paired_static_yaw_change_deg": {
+    "before": 20.4237505807,
+    "after": 0.114530973,
+    "external_heading_truth": false
+  },
+  "shake_return": {
+    "samples": 31452,
+    "final_static_samples": 5025,
+    "relative_rpy_deg": [
+      -0.0775100849,
+      -0.1273529287,
+      -9.2523412428
+    ],
+    "external_orientation_truth": false
+  }
+}

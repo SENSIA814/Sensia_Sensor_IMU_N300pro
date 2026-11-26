@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">SENSIA N300 Pro · Python IMU Toolkit</title>
+<desc id="desc">500 Hz raw inertial measurements, Python attitude estimation and visualization. An RFU coordinate diagram and 2 millisecond sampling marks describe the system.</desc>
+<rect width="1200" height="400" rx="16" fill="#0d1420"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans CJK SC, PingFang SC, sans-serif">
+  <g id="project-title">
+    <text x="56" y="62" font-size="22" letter-spacing="3" fill="#92a1b7">SENSIA / INERTIAL SYSTEMS</text>
+    <text x="52" y="158" font-size="88" font-weight="700" fill="#e5edf7">N300 PRO</text>
+    <text x="56" y="224" font-size="38" font-weight="600" fill="#55cfed">500 Hz 原始采集</text>
+    <text x="56" y="275" font-size="32" fill="#e5edf7">Python 姿态解算与可视化</text>
+    <text x="56" y="346" font-size="23" fill="#92a1b7">ESKF v1.2 · AHRS EKF · Suh-IKF</text>
+  </g>
+  <g id="sensor-coordinate-system" transform="translate(930 176)" stroke-width="2" stroke-linejoin="round">
+    <path d="M-100 -16 L-16 -61 L108 -15 L24 34 Z M-100 -16 V26 L24 76 L108 27 V-15 M24 34 V76" fill="none" stroke="#92a1b7"/>
+    <path d="M0 4 L152 61 M152 61 L139 49 M152 61 L134 62" fill="none" stroke="#55cfed"/>
+    <path d="M0 4 L-104 81 M-104 81 L-87 76 M-104 81 L-95 64" fill="none" stroke="#ffbf69"/>
+    <path d="M0 4 V-108 M0 -108 L-7 -94 M0 -108 L7 -94" fill="none" stroke="#e5edf7"/>
+    <text x="154" y="88" fill="#55cfed" font-size="25">X</text>
+    <text x="-126" y="106" fill="#ffbf69" font-size="25">Y</text>
+    <text x="13" y="-103" fill="#e5edf7" font-size="25">Z</text>
+    <text x="-22" y="3" fill="#e5edf7" font-size="24">RFU</text>
+  </g>
+  <g id="sampling-cadence" fill="none" stroke="#55cfed" stroke-width="2">
+    <path d="M756 318 H1128 M780 306 V330 M860 306 V330 M940 306 V330 M1020 306 V330 M1100 306 V330"/>
+    <circle cx="780" cy="318" r="4" fill="#55cfed"/><circle cx="860" cy="318" r="4" fill="#55cfed"/>
+    <circle cx="940" cy="318" r="4" fill="#55cfed"/><circle cx="1020" cy="318" r="4" fill="#55cfed"/><circle cx="1100" cy="318" r="4" fill="#55cfed"/>
+  </g>
+  <text x="939" y="365" text-anchor="middle" font-size="24" fill="#92a1b7">2 ms / HI91</text>
+</g>
+</svg>
